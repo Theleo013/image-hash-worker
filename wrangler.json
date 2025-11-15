@@ -1,0 +1,5 @@
+{
+  "name": "image-hash-worker",
+  "main": "worker/index.js",
+  "compatibility_date": "2025-11-15"
+}
