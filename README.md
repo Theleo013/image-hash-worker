@@ -1,1 +1,0 @@
-# image-hash-worker
